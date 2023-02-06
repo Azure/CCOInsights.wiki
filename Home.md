@@ -140,5 +140,5 @@ Any use of third-party trademarks or logos are subject to those third-party's po
 [DashboardsFolder]: <https://github.com/Azure/CCOInsights/tree/main/dashboards>
 [InfraDashboardFolder]: <https://github.com/Azure/CCOInsights/tree/main/dashboards/CCODashboard-Infra>
 [GovDashboardFolder]: <https://github.com/Azure/CCOInsights/tree/main/dashboards/>
-[GitHubDashboardFolder]: <https://github.com/Azure/CCOInsights/tree/main/dashboards/GitHub%20Dashboard>
-[ADODashboardFolder]: <https://github.com/Azure/CCOInsights/tree/main/dashboards/ADO%20Dashboard>
+[GitHubDashboardFolder]: <https://github.com/Azure/CCOInsights/tree/main/dashboards/GitHubDashboard-Contributors>
+[ADODashboardFolder]: <https://github.com/Azure/CCOInsights/tree/main/dashboards/ADODashboard-Contributors>
