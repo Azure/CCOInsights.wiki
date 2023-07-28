@@ -62,7 +62,10 @@ The CCO Azure Infrastructure Dashboard requires you to install the Power BI Cust
 
 To install the custom connector you must copy the file [CCoDashboardAzureConnector.mez][CCoDashboardAzureConnector] from the **ccodashboard/dashboards/CCODashboard-Infrastructure/** folder to the folder that Power BI creates by default in the Documents folder in your PC. If this folder doesn't exist, you can create a new one with this name.
 
-The path should be **C:\Users\\%username%\Documents\Power BI Desktop\Custom Connectors** or if you are using OneDrive to backup the documents folder this path would not work for you and you should manually go to your documents folder and create the folder structure there.
+
+The path should be **C:\Users\%username%\Documents\Power BI Desktop\Custom Connectors** . 
+
+**Note**: Recently some users are having problems with the connector and Power BI due One Drive. If this is the case, the folder structure needs to be created within OneDrive folder **....\Documents\Power BI Desktop\Custom Connectors** after that the custom connector will be recognized.
 
 ![CustomConnectorFolder][CustomConnectorFolder]
 
