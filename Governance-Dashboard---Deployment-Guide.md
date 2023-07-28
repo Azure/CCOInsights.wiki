@@ -48,7 +48,7 @@ To install the custom connector you must copy the file [CCoDashboardAzureConnect
 
 The path should be **C:\Users\%username%\Documents\Power BI Desktop\Custom Connectors** . 
 
-**Note**: Recently some users are having problems with the connector and Power BI due One Drive. If this is the case, the folder structure needs to be created within OneDrive folder **....\Documents\Power BI Desktop\Custom Connectors** after that the custom connector will be recognized.
+**Note**: Recently some users are having problems with the connector and Power BI due One Drive. If this is the case, the folder structure needs to be created within OneDrive folder **....\Documents\Power BI Desktop\Custom Connectors** and after that the custom connector will be recognized.
 
 ![CustomConnectorFolder][CustomConnectorFolder]
 
