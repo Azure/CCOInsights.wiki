@@ -12,7 +12,8 @@
   - [Data Model Relationships missing](#data-model-relationships-missing)
   - [Errors regarding missing `column1` on refresh](#errors-regarding-missing-column1-on-refresh)
   - [Custom connector not recognized](#custom-connector-not-recognized)
-
+  - ["Invoked Custom Function" step error](#invoked-custom-function-step-error)
+  - [Using CCO Insights with Azure subscriptions provided by Visual Studio benefits (MSDN)](#using-cco-insights-with-azure-subscriptions-provided-by-visual-studio-benefits-msdn)
 ---
 
 <br>
